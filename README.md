@@ -606,9 +606,27 @@ Meeting transcripts and e-mails can contain personal or confidential information
 9. React documentation, https://react.dev.
 
 
+
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
-See the [LICENSE](LICENSE) file for details.
+> **Note:** Third-party libraries (React, FastAPI, SQLAlchemy, PyMuPDF, python-docx and others) are subject to their own licenses.
+
+---
+
+## Acknowledgements
+
+- FastAPI and Starlette developers
+- React and Vite development communities
+- SQLAlchemy developers
+- PyMuPDF and python-docx contributors
+- Open-source community
+- Project guide, Department of Information Technology and Saveetha Engineering College
+
+---
+
+## Disclaimer
+
+This repository provides an academic prototype. It does not guarantee that a generated SRS is complete or correct. The author and contributors are not responsible for decisions made solely from its outputs. A person must review the SRS before it is used for development.
 
