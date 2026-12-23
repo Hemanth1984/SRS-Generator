@@ -604,3 +604,11 @@ Meeting transcripts and e-mails can contain personal or confidential information
 7. T. Preston-Werner, *Semantic Versioning 2.0.0*, https://semver.org.
 8. FastAPI documentation, https://fastapi.tiangolo.com.
 9. React documentation, https://react.dev.
+
+
+## License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
