@@ -130,8 +130,36 @@ python -m pip install -r requirements.txt
 
 <img width="1931" height="1244" alt="image" src="https://github.com/user-attachments/assets/db5b9329-c173-4a0b-b51d-360a22410120" />
 
-<img width="1057" height="1052" alt="image" src="https://github.com/user-attachments/assets/d5bae6cc-eb95-4759-8bbd-ef6c3001b4d6" />
 
+```mermaid
+flowchart TD
+    A["BRD Upload - PDF or DOCX"] --> B["Extract Text"]
+    B --> C["Split into Requirement Sentences"]
+    C --> D["Rule-Based Analyser"]
+
+    D --> E["Vague"]
+    D --> F["Incomplete"]
+    D --> G["Conflict"]
+    D --> H["Duplicate"]
+    D --> I["Missing Topics"]
+
+    E --> J["Clarification Chat - Max 6 Questions"]
+    F --> J
+    G --> J
+    H --> J
+    I --> J
+
+    J --> K["Reviewer: Approve / Edit / Reject"]
+    K --> L["SRS V1.0"]
+    L --> M["PM Verification"]
+    M --> N["Teams .vtt or E-mail Upload"]
+    N --> O["Change Extraction"]
+    O --> P["Reviewer Approves Changes"]
+    P --> Q["Semantic Version Bump"]
+    Q --> R["Dashboard, Timeline and DOCX Export"]
+```
+
+    
 ### Processing stages
 
 1. Upload a PDF or DOCX BRD.
